@@ -1,0 +1,277 @@
+\use{document}
+
+// ── "Now What?" — a short instruction manual for the new convert ─────────────
+// Third piece of the evangelism kit (field manual → tract → this). Instructional
+// in form, every claim anchored to a quoted verse, with a running nudge to read
+// the verse itself so the booklet doubles as a model for checking Scripture.
+//
+// Scripture: Berean Standard Bible (public domain). NOTE: verse wording below is
+// a working transcription and needs a proofread against the Berean text before print.
+
+// ── Page frame: half-letter (5.5x8.5in), the trim you get folding a Letter sheet ──
+\geometry paperwidth:5.5in paperheight:8.5in left:1.5cm right:1.5cm top:1.4cm bottom:1.4cm
+
+// ════════════════════════════════════════════════════════════════════════════
+// Authoring vocabulary
+// ════════════════════════════════════════════════════════════════════════════
+
+// A numbered section head, accent-coloured.
+\def sec num title {
+  \bigskip
+  \leftline{\color{#8a7357}\font lmroman 15 bold \num.\hskip 7 \title}
+  \vskip 7pt
+  \noindent
+}
+
+// An unnumbered head (Start Here, Your First Week, …).
+\def head title {
+  \bigskip
+  \leftline{\color{#8a7357}\font lmroman 15 bold \title}
+  \vskip 7pt
+  \noindent
+}
+
+// A bold run-in subhead within a section.
+\def sub title {
+  \medskip
+  \leftline{\font lmroman 11 bold \title}
+  \vskip 2pt
+  \noindent
+}
+
+// Verse blocks share ONE continuous accent bar. \verses{…} draws a single left
+// \vrule beside a \parbox that holds any number of \v{ref}{text} lines, each set as
+// its own paragraph; a small parskip separates them, so the bar spans the whole
+// group and grows to fit however many verses it contains. The \vrule runs to the
+// height and depth of the enclosing \hbox (which the \parbox sets), so nothing about
+// the count is hard-coded. Pure box assembly — no engine support needed.
+//
+//   \verses{\v{Ref A}{…}\v{Ref B}{…}\v{Ref C}{…}}   // any number, one bar
+//
+// \v — one verse: reference bold in the accent colour, run in before the verse,
+// which is set italic in curly quotes. Ends its own paragraph.
+\def v ref text {\color{#8a7357}\font lmroman 10 bold \ref\hskip 7 \color{#1a1a1a}\font lmroman 10 italic \text\par}
+
+\def verses body {
+  \smallskip
+  \setbox versebox \vtop{\set hsize {290}\set parindent {0}\set parskip {6}\body}
+  \set vh {\ht versebox}
+  \set vd {\dp versebox}
+  \noindent\hskip 5 \hbox{\color{#8a7357}\vrule width:1.2pt height:\calc{\vh + 2.5} depth:\calc{\vd + 2.5}\kern 11 \box versebox}
+  \par
+  \smallskip\noindent
+}
+
+// \verse — convenience for a lone verse: a one-item group.
+\def verse ref text {\verses{\v{\ref}{\text}}}
+
+// ════════════════════════════════════════════════════════════════════════════
+// Cover (folio suppressed for this page only)
+// ════════════════════════════════════════════════════════════════════════════
+{\def footline {\hss}
+\vskip 120pt
+\centerline{\color{#8a7357}\font lmroman 32 bold Now What?}
+\vskip 12pt
+\centerline{\font lmroman 13 italic A Short Guide for New Followers of Jesus}
+\vfil
+\centerline{\font lmroman 9 regular Scripture quoted from the Berean Standard Bible}
+\smallskip
+\centerline{\font lmroman 9 regular (public domain)}
+\vskip 22pt
+\centerline{\font lmroman 9 regular Christian Evangelism Media}
+\vskip 24pt
+\eject}
+
+// ════════════════════════════════════════════════════════════════════════════
+// Start Here
+// ════════════════════════════════════════════════════════════════════════════
+\head{Start Here}
+If you have just put your trust in Jesus Christ, something real has happened---whether
+or not you feel it yet. This little guide exists to help you take your first steps and to
+keep you from getting lost in them.
+
+Read it slowly. Every time you see a verse, stop and read the verse itself---not just my
+words about it. Learning to check things against the Bible is one of the most important
+habits you can build, and this booklet is a good place to start practicing it.
+
+Work through it in order. Each section builds on the one before.
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{1}{What Just Happened}
+The first thing to settle is what actually took place, because your feelings will go up
+and down and you cannot build on them.
+
+You did not earn this. You received it. God did the saving; you trusted Him.
+
+\verse{Ephesians 2:8--9}{For it is by grace you have been saved through faith, and this
+not from yourselves; it is the gift of God, not by works, so that no one can boast.}
+
+Because it rests on what Christ did and not on how well you perform, it is secure. Read
+these next two slowly.
+
+\verses{
+\v{John 5:24}{Truly, truly, I tell you, whoever hears My word and believes Him who
+sent Me has eternal life and will not come into judgment. Indeed, he has crossed over
+from death to life.}
+\v{John 10:28}{I give them eternal life, and they will never perish. No one can
+snatch them out of My hand.}
+}
+
+Notice the words \textbf{has} and \textbf{never}. Not \textit{might}, not \textit{if
+you keep it up}. Your standing does not switch on and off with your mood.
+
+\sub{If you don't feel different}
+Some people feel a flood of emotion; many feel almost nothing at first. Neither one
+proves or disproves anything. Faith rests on God's promise, not on the size of a feeling.
+Feelings will come, and they will go, and God's word stays put.
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{2}{Read the Bible}
+This is now your food, not an optional extra. It is how God speaks to you and how you
+come to know Him.
+
+\verses{
+\v{2 Timothy 3:16}{All Scripture is God-breathed and is profitable for instruction,
+for conviction, for correction, and for training in righteousness,}
+\v{Matthew 4:4}{Man shall not live on bread alone, but on every word that comes from
+the mouth of God.}
+}
+
+\sub{Where to start}
+Don't start at page one and try to read straight through---you'll stall. Start with the
+life of Jesus.
+
+\begin{enumerate}
+\item Read the Gospel of \textbf{John} first. It was written to help people believe and
+understand who Jesus is.
+\item Then read \textbf{Mark}---short, fast, and vivid---to see what Jesus did.
+\item After that, read \textbf{Acts} to see how the first followers lived, then a letter
+like \textbf{Philippians}.
+\end{enumerate}
+
+\sub{How to read it}
+\begin{itemize}
+\item A little every day beats a lot once in a while. Even ten minutes.
+\item Read slowly and ask: What does this show me about God? About myself? Is there
+something to do?
+\item When something grips you, stop and pray it back to God.
+\item Don't panic over the hard parts. Keep going; they get clearer with time and with
+help from others.
+\end{itemize}
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{3}{Pray}
+Prayer is simply talking to God. There is no special language and no minimum skill. He is
+now your Father, and He wants to hear from you.
+
+\verses{
+\v{Philippians 4:6}{Be anxious for nothing, but in everything, by prayer and petition,
+with thanksgiving, present your requests to God.}
+\v{1 Thessalonians 5:17}{Pray without ceasing.}
+}
+
+\sub{A simple pattern}
+If you don't know what to say, this order helps.
+
+\begin{itemize}
+\item \textbf{Praise}---thank God for who He is and what He has done.
+\item \textbf{Confess}---admit where you have gone wrong, and receive His forgiveness.
+\item \textbf{Ask}---bring Him your needs and the needs of others.
+\item \textbf{Yield}---tell Him you want His will, and mean it.
+\end{itemize}
+
+You can pray out loud, in your head, walking, or on your knees. Jesus gave His followers a
+model prayer worth learning by heart---read it in Matthew 6:9--13.
+
+\sub{When God feels far away}
+He isn't. Feelings of distance are normal and are not the measure of the relationship.
+Keep talking to Him anyway. Persistence in prayer is itself an act of faith.
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{4}{Find Other Christians}
+You were never meant to do this alone. God places new believers into a family---a local
+church---where you are taught, encouraged, corrected, and put to work.
+
+\verses{
+\v{Hebrews 10:24--25}{And let us consider how to spur one another on to love and good
+deeds. Let us not neglect meeting together, as some have made a habit, but let us
+encourage one another, and all the more as you see the Day approaching.}
+\v{Acts 2:42}{They devoted themselves to the apostles' teaching and to the fellowship,
+to the breaking of bread and to prayer.}
+}
+
+\sub{What to look for in a church}
+\begin{itemize}
+\item The Bible is opened and taught as true and authoritative.
+\item Jesus---His death and resurrection---is central, not a side note.
+\item People love one another and welcome newcomers.
+\item You are pointed to Christ, not to a personality or a program.
+\end{itemize}
+
+Go this week if you can. Introduce yourself as a new believer and ask someone to help you
+get started. Most churches will be glad to. Ask them about baptism too---Jesus commands it
+as the public first step of obedience (Matthew 28:19), and your church will walk you
+through it.
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{5}{What to Expect Now}
+Knowing what's coming keeps you from panicking when it arrives. None of the following means
+something has gone wrong.
+
+\sub{Growth is slow}
+You will not become mature overnight. God grows His people gradually, like a plant, over a
+lifetime.
+
+\verse{2 Peter 3:18}{But grow in the grace and knowledge of our Lord and Savior Jesus
+Christ.}
+
+\sub{You will still sin}
+Following Jesus does not make you instantly perfect. When you fall, don't hide and don't
+give up---come back to God, confess honestly, and keep walking. He forgives.
+
+\verse{1 John 1:9}{If we confess our sins, He is faithful and just to forgive us our sins
+and to cleanse us from all unrighteousness.}
+
+\sub{You will face doubt and pushback}
+Doubts will come, and some people around you may not understand or may push against your
+new faith. This is normal and was promised. Bring your doubts into the light---to God, to
+the Bible, to mature believers---rather than nursing them in secret.
+
+\verse{John 16:33}{In the world you will have tribulation. But take courage; I have
+overcome the world!}
+
+// ════════════════════════════════════════════════════════════════════════════
+\sec{6}{Truths to Hold On To}
+On hard days, come back to these. They are true whether or not you feel them. Consider
+memorizing one or two.
+
+\verses{
+\v{Romans 8:1}{Therefore there is now no condemnation for those who are in Christ
+Jesus.}
+\v{Romans 8:38--39}{For I am convinced that neither death nor life\dots nor anything
+else in all creation, will be able to separate us from the love of God that is in Christ
+Jesus our Lord.}
+\v{Philippians 1:6}{He who began a good work in you will carry it on to completion
+until the day of Christ Jesus.}
+\v{Matthew 28:20}{And surely I am with you always, even to the end of the age.}
+}
+
+// ════════════════════════════════════════════════════════════════════════════
+\head{Your First Week}
+Keep it simple. Start these now.
+
+\begin{enumerate}
+\item Read one chapter of John's Gospel each day.
+\item Pray for a few minutes each morning or night---praise, confess, ask, yield.
+\item Contact or visit a Bible-teaching church, and ask about baptism.
+\item Tell one person what has happened to you.
+\end{enumerate}
+
+\bigskip
+\bigskip
+\centerline{\font lmroman 12 italic Welcome to the family.}
+\smallskip
+{\centering\font lmroman 12 italic You have begun the best journey there is---and you are
+not walking it alone.
+
+}
