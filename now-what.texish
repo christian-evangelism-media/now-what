@@ -275,3 +275,24 @@ Keep it simple. Start these now.
 not walking it alone.
 
 }
+
+// ════════════════════════════════════════════════════════════════════════════
+// Public-domain dedication — the closing page. No folio: this is back matter.
+// ════════════════════════════════════════════════════════════════════════════
+\vfil\eject
+\def footline {\hss}
+\vfil
+\centerline{\color{#8a7357}\font lmroman 26 bold Now What?}
+\vskip 26pt
+\centerline{\font lmroman 14 bold In the Public Domain}
+\vskip 26pt
+
+\noindent{\font lmroman 10 regular To the extent possible under law, the author has waived all
+copyright and related rights to this work (CC0~1.0 Universal). You are free to copy, modify,
+distribute, and print it, even commercially, without asking permission. Spread it freely.}
+
+\vskip 24pt
+\noindent{\font lmroman 9 regular Scripture is quoted from the \textbf{Berean Standard Bible}
+(BSB), a public-domain translation.}
+\vfil
+\eject
