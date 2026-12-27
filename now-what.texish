@@ -15,11 +15,16 @@
 // Authoring vocabulary
 // ════════════════════════════════════════════════════════════════════════════
 
+// Lists are set solid, with no space around them or between their items.
+\set listabove {0pt}
+\set listbelow {0pt}
+\set itemsep {0pt}
+
 // A numbered section head, accent-coloured.
 \def sec num title {
   \bigskip
   \leftline{\color{#8a7357}\font lmroman 15 bold \num.\hskip 7 \title}
-  \vskip 7pt
+  \nobreak\vskip 7pt
   \noindent
 }
 
@@ -27,7 +32,7 @@
 \def head title {
   \bigskip
   \leftline{\color{#8a7357}\font lmroman 15 bold \title}
-  \vskip 7pt
+  \nobreak\vskip 7pt
   \noindent
 }
 
@@ -35,7 +40,7 @@
 \def sub title {
   \medskip
   \leftline{\font lmroman 11 bold \title}
-  \vskip 2pt
+  \nobreak\vskip 2pt
   \noindent
 }
 
@@ -55,9 +60,7 @@
 \def verses body {
   \smallskip
   \setbox versebox \vtop{\set hsize {290}\set parindent {0}\set parskip {6}\body}
-  \set vh {\ht versebox}
-  \set vd {\dp versebox}
-  \noindent\hskip 5 \hbox{\color{#8a7357}\vrule width:1.2pt height:\calc{\vh + 2.5} depth:\calc{\vd + 2.5}\kern 11 \box versebox}
+  \noindent\hskip 5 \hbox{\color{#8a7357}\vrule width:1.2pt height:{ht("versebox") + 2.5} depth:{dp("versebox") + 2.5}\kern 11 \box versebox}
   \par
   \smallskip\noindent
 }
@@ -117,7 +120,7 @@ from death to life.}
 snatch them out of My hand.}
 }
 
-Notice the words \textbf{has} and \textbf{never}. Not \textit{might}, not \textit{if
+Notice the words \bold{has} and \bold{never}. Not \italic{might}, not \italic{if
 you keep it up}. Your standing does not switch on and off with your mood.
 
 \sub{If you don't feel different}
@@ -142,11 +145,11 @@ Don't start at page one and try to read straight through---you'll stall. Start w
 life of Jesus.
 
 \begin{enumerate}
-\item Read the Gospel of \textbf{John} first. It was written to help people believe and
+\item Read the Gospel of \bold{John} first. It was written to help people believe and
 understand who Jesus is.
-\item Then read \textbf{Mark}---short, fast, and vivid---to see what Jesus did.
-\item After that, read \textbf{Acts} to see how the first followers lived, then a letter
-like \textbf{Philippians}.
+\item Then read \bold{Mark}---short, fast, and vivid---to see what Jesus did.
+\item After that, read \bold{Acts} to see how the first followers lived, then a letter
+like \bold{Philippians}.
 \end{enumerate}
 
 \sub{How to read it}
@@ -174,10 +177,10 @@ with thanksgiving, present your requests to God.}
 If you don't know what to say, this order helps.
 
 \begin{itemize}
-\item \textbf{Praise}---thank God for who He is and what He has done.
-\item \textbf{Confess}---admit where you have gone wrong, and receive His forgiveness.
-\item \textbf{Ask}---bring Him your needs and the needs of others.
-\item \textbf{Yield}---tell Him you want His will, and mean it.
+\item \bold{Praise}---thank God for who He is and what He has done.
+\item \bold{Confess}---admit where you have gone wrong, and receive His forgiveness.
+\item \bold{Ask}---bring Him your needs and the needs of others.
+\item \bold{Yield}---tell Him you want His will, and mean it.
 \end{itemize}
 
 You can pray out loud, in your head, walking, or on your knees. Jesus gave His followers a
@@ -292,7 +295,7 @@ copyright and related rights to this work (CC0~1.0 Universal). You are free to c
 distribute, and print it, even commercially, without asking permission. Spread it freely.}
 
 \vskip 24pt
-\noindent{\font lmroman 9 regular Scripture is quoted from the \textbf{Berean Standard Bible}
+\noindent{\font lmroman 9 regular Scripture is quoted from the \bold{Berean Standard Bible}
 (BSB), a public-domain translation.}
 \vfil
 \eject
